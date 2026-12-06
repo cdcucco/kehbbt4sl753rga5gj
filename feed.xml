@@ -10,20 +10,18 @@
     <itunes:category text="Leisure"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>Mix 2026-12-05</title>
-      <description>Tonight (8:20): Small Town Murder.
+      <title>Mix 2026-12-06</title>
+      <description>Tonight (7:50): Small Town Murder.
 
-1. [0:00:00] Small Town Murder: #423 - The Killer Has Something In His Pants - Walsenburg, Colorado (2:26)
-2. [2:26:05] Small Town Murder: #421 - Three Murders &amp; Six Congenital Idiots - Starke, Florida (2:38)
-3. [5:04:49] Small Town Murder: #420 - Cheating, Lies &amp; Corn Rakes - Earlville, Iowa (1:05)
-4. [6:10:01] Small Town Murder: #418 - The Stranger &amp; The Psychic - Scarborough, Maine (1:06)
-5. [7:16:37] Small Town Murder: #416 - The Incredible Disappearing Head - North Canton, Ohio (1:04)
+1. [0:00:00] Small Town Murder: #419 - A Major Lack Of Aloha - Hilo, Hawaii (2:37)
+2. [2:37:30] Small Town Murder: #417 - No Body, No Crime... Except For That Head - Hazelton, Idaho (2:31)
+3. [5:08:52] Small Town Murder: #415 - Dirty Desires, Killer Consequences - Columbia, Illinois (2:41)
 
 Ads removed. Times are where each episode starts in the mix.</description>
-      <pubDate>Sat, 05 Dec 2026 13:29:05 -0600</pubDate>
-      <guid isPermaLink="false">mix-2026-12-05</guid>
-      <enclosure url="https://github.com/cdcucco/kehbbt4sl753rga5gj/releases/download/mix-2026-12-05/mix-2026-12-05.mp3" length="240354392" type="audio/mpeg"/>
-      <itunes:duration>30044</itunes:duration>
+      <pubDate>Sun, 06 Dec 2026 13:26:51 -0600</pubDate>
+      <guid isPermaLink="false">mix-2026-12-06</guid>
+      <enclosure url="https://github.com/cdcucco/kehbbt4sl753rga5gj/releases/download/mix-2026-12-06/mix-2026-12-06.mp3" length="225761766" type="audio/mpeg"/>
+      <itunes:duration>28220</itunes:duration>
     </item>
   </channel>
 </rss>
