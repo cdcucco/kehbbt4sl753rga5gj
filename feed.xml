@@ -10,20 +10,18 @@
     <itunes:category text="Leisure"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>Mix 2026-12-12</title>
-      <description>Tonight (8:20): Small Town Murder.
+      <title>Mix 2026-12-13</title>
+      <description>Tonight (7:30): Small Town Murder.
 
-1. [0:00:00] Small Town Murder: #397 - Stunning Brutality, Shocking Stupidity - Dumfries, Virginia (2:28)
-2. [2:28:45] Small Town Murder: #396 - Sifting Through Suspects - Rock Hill, South Carolina (1:08)
-3. [3:36:51] Small Town Murder: #395 - Not Answering The Call Of Duty - Foster, Rhode Island (2:36)
-4. [6:13:33] Small Town Murder: #390 - Too Fat To Kill - Ramsey, New Jersey (1:04)
-5. [7:18:15] Small Town Murder: #392 - The Face Of Evil - Nowra, New South Wales, Australia (1:01)
+1. [0:00:00] Small Town Murder: #393 - The Neighborhood Monster - Arkansas City, Kansas (2:32)
+2. [2:32:29] Small Town Murder: #391 - The Family Death Curse - Vaughan, Mississippi (2:33)
+3. [5:06:24] Small Town Murder: #389 - The Legend Of Curly's Cheese - Mount Horeb, Wisconsin (2:23)
 
 Ads removed. Times are where each episode starts in the mix.</description>
-      <pubDate>Sat, 12 Dec 2026 13:29:38 -0600</pubDate>
-      <guid isPermaLink="false">mix-2026-12-12</guid>
-      <enclosure url="https://github.com/cdcucco/kehbbt4sl753rga5gj/releases/download/mix-2026-12-12/mix-2026-12-12.mp3" length="240013127" type="audio/mpeg"/>
-      <itunes:duration>30002</itunes:duration>
+      <pubDate>Sun, 13 Dec 2026 13:25:49 -0600</pubDate>
+      <guid isPermaLink="false">mix-2026-12-13</guid>
+      <enclosure url="https://github.com/cdcucco/kehbbt4sl753rga5gj/releases/download/mix-2026-12-13/mix-2026-12-13.mp3" length="215999075" type="audio/mpeg"/>
+      <itunes:duration>27000</itunes:duration>
     </item>
   </channel>
 </rss>
