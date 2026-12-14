@@ -10,18 +10,20 @@
     <itunes:category text="Leisure"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>Mix 2026-12-13</title>
-      <description>Tonight (7:30): Small Town Murder.
+      <title>Mix 2026-12-14</title>
+      <description>Tonight (8:03): Small Town Murder.
 
-1. [0:00:00] Small Town Murder: #393 - The Neighborhood Monster - Arkansas City, Kansas (2:32)
-2. [2:32:29] Small Town Murder: #391 - The Family Death Curse - Vaughan, Mississippi (2:33)
-3. [5:06:24] Small Town Murder: #389 - The Legend Of Curly's Cheese - Mount Horeb, Wisconsin (2:23)
+1. [0:00:00] Small Town Murder: #387 - The Rantings Of A Serial Killer - Clarksburg, West Virginia (2:31)
+2. [2:31:33] Small Town Murder: #386 - Cheers To My Killer - Whitewood, South Dakota (1:07)
+3. [3:39:11] Small Town Murder: #385 - Lust, Blood, Cruelty &amp; Snakes - Lothian, Maryland (2:22)
+4. [6:01:31] Small Town Murder: #384 - Dismembering Grandma - Trail Creek, Indiana (1:03)
+5. [7:04:54] Small Town Murder: #380 - The Atomic Wedgie Killer - McLoud, Oklahoma (0:58)
 
 Ads removed. Times are where each episode starts in the mix.</description>
-      <pubDate>Sun, 13 Dec 2026 13:25:49 -0600</pubDate>
-      <guid isPermaLink="false">mix-2026-12-13</guid>
-      <enclosure url="https://github.com/cdcucco/kehbbt4sl753rga5gj/releases/download/mix-2026-12-13/mix-2026-12-13.mp3" length="215999075" type="audio/mpeg"/>
-      <itunes:duration>27000</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 13:27:51 -0600</pubDate>
+      <guid isPermaLink="false">mix-2026-12-14</guid>
+      <enclosure url="https://github.com/cdcucco/kehbbt4sl753rga5gj/releases/download/mix-2026-12-14/mix-2026-12-14.mp3" length="232179318" type="audio/mpeg"/>
+      <itunes:duration>29022</itunes:duration>
     </item>
   </channel>
 </rss>
